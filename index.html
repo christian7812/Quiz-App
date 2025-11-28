@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+<body class="min-h-screen">
+    <!--Category-->
+    <div id="categoryScreen" class="space-y-10 mt-16 sm:mt-20">
+   <h1 class="font-bold text-center text-5xl">Categories</h1>
+ 
+   <!--category buttons-->
+   <div class="flex flex-col space-y-6 items-center">
+    <button class="category-btn h-10 w-64 sm:w-100 rounded-lg bg-blue-800 font-bold text-white hover:bg-blue-600 active:bg-blue-900" data-category="html">HTML</button>
+    <button class="category-btn h-10 w-64 sm:w-100 rounded-lg bg-blue-800 font-bold text-white hover:bg-blue-600 active:bg-blue-900" data-category="css">Css</button>
+    <button class="category-btn h-10 w-64 sm:w-100 rounded-lg bg-blue-800 font-bold text-white hover:bg-blue-600 active:bg-blue-900" data-category="js">Javascript</button>
+    <button class="category-btn h-10 w-64 sm:w-100 rounded-lg bg-blue-800 font-bold text-white hover:bg-blue-600 active:bg-blue-900" data-category="general">General Knowledge</button>
+    <button class="category-btn h-10 w-64 sm:w-100 rounded-lg bg-blue-800 font-bold text-white hover:bg-blue-600 active:bg-blue-900" data-category="history">History</button>
+   </div>
+    </div><!--Category-->
+
+<!--Quiz Screen-->
+<div id="quizScreen" class="hidden mt-5">
+    <!--Progress Bar-->
+<div class="w-full h-2 overflow-hidden">
+    <div class="h-full bg-blue-600 w-0 transition-all mb-5" id="progressBar"></div>
+</div><!--Progress Bar-->
+
+<!--Question & Answers-->
+<h2 id="question" class="font-semibold text-center text-2xl mb-5"></h2>
+<div id="answers" class="flex items-center space-y-5 flex-col mb-4"></div>
+
+<!--Next Button & Timer-->
+<div class="flex items-center justify-between">
+    <p id="timer" class="font-semibold">Time: 10s</p>
+    <button id="nextButton" class="px-6 py-2 rounded-xl bg-blue-500 font-bold text-white">Next</button>
+</div>
+</div>
+
+<!--Results Screen-->
+<div id="resultScreen" class="text-center hidden mt-5">
+    <h2 class="font-mono text-2xl">Your Score</h2>
+    <p id="scoreText" class="font-semibold"></p>
+    <p id="highScore" class="font-semibold"></p>
+ <button id="restartButton" class="px-6 py-2 rounded-md bg-blue-700 font-bold shadow-2xl text-white">Replay</button>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
